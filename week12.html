@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="Mattie Bellet" content="Calculator">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Factorial Calculator</title>
+    <link rel="shortcut icon" href="aw man.gif">
+    <style>
+        body {
+            background-color: rgb(141, 167, 138);
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        form {
+            margin-top: 20px;
+        }
+
+        button {
+            background-color: rgb(80, 118, 74);
+            color: beige;
+            border: none;
+            border-radius: 8px;
+            padding: 8px 15px;
+            margin: 5px;
+            cursor: pointer;
+        }
+
+        p {
+            color: beige;
+            background-color: rgb(80, 118, 74);
+            width: 250px;
+            margin: 20px auto;
+            text-align: center;
+            border-radius: 10px;
+            padding: 10px;
+        }
+
+        h1 {
+            color: #2a4d2a;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1 id="result">Put In Any Number!</h1>
+
+    <form id="myform">
+        Number: <input type="text">
+    </form>
+
+    <button onclick="factorial()">Do Factorial stuff </button>
+
+    <script>
+        function factorial() {
+
+            let num = document.getElementById("myform").elements[0].value;
+            num = Number(num);
+
+            let total = 1; 
+            let i = 1;
+
+            while (i <= num) {
+                total = total * i;
+                i++;
+            }
+
+            document.getElementById("result").innerHTML =
+                num + "! = " + total;
+        }
+    </script>
+    <br>
+    <br>
+    <img src="awman-ezgif.com-added-text.gif">
+    <br>
+    <br>
+    <img src="me-ezgif.com-added-text.gif">
+</body>
+</html>

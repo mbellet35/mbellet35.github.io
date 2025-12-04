@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Mattie Bellet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FizzBuzz</title>
+  <link rel="shortcut icon" href="cat crying.webp">
+    <style>
+        body {
+            background-color: rgb(141, 167, 138);
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        p {
+            color: beige;
+            background-color: rgb(80, 118, 74);
+            width: 250px;
+            margin: 20px auto;
+            text-align: center;
+            border-radius: 10px;
+            padding: 10px;
+        }
+
+        h1 {
+            color: #2a4d2a;}
+
+        button {
+            background-color: rgb(80, 118, 74);
+            color: beige;
+            border: none;
+            border-radius: 8px;
+            padding: 8px 15px;
+            margin: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #2a4d2a;
+        }
+
+        img {
+        display: block;            
+        margin: 20px auto;        
+        width: 200px;               
+        border-radius: 10px;         
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 id="resultHeader">Place in your favorite number!</h1>
+
+    <form id="myform" onsubmit="fizzbuzz(); return false;">
+        <p>
+            Enter a number:
+            <input type="number" id="numberInput" name="numberInput">
+        </p>
+    </form>
+
+    <button onclick="fizzbuzz()">Run FizzBuzz</button>
+    <button onclick="fizzbuzz()">Again!</button>
+    <br>
+    <img src="kill me.gif">
+
+    <script>
+        function fizzbuzz() {
+            let value = document.getElementById("numberInput").value;
+            let num = Number(value);
+            let header = document.getElementById("resultHeader");
+
+            if (isNaN(num) || value === "") {
+                header.textContent = "Please enter a valid number!";
+                return;
+            }
+
+            if (num % 3 === 0 && num % 5 === 0) {
+                header.textContent = "FizzBuzz";
+            } else if (num % 3 === 0) {
+                header.textContent = "Fizz";
+            } else if (num % 5 === 0) {
+                header.textContent = "Buzz";
+            } else {
+                header.textContent = num;
+            }
+        }
+    </script>
+
+</body>
+</html>
+

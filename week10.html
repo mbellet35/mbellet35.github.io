@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="Mattie Bellet" content="Week 10">
+  <meta name="Enter name" content="Week 10 in class work">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Week 10 Queue</title>
+  <link rel="shortcut icon" href="bug.webp">
+
+  <style>
+    body {
+      background-color: rgb(141, 167, 138);
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+    
+ p {
+        color: beige;
+        background-color: rgb(80, 118, 74);
+        width: 250px;
+        margin: 20px auto;
+        text-align: center;
+        border-radius: 10px;
+        padding: 10px;
+ }
+    h1 {
+      color: #2a4d2a;
+    }
+
+    input[type="text"] {
+      width: 200px;
+      padding: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      background-color: rgb(80, 118, 74);
+      color: beige;
+      border: none;
+      border-radius: 8px;
+      padding: 8px 15px;
+      margin: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #2a4d2a;
+    }
+
+    #nowServing {
+      font-weight: bold;
+      margin-top: 20px;
+      color: #2a4d2a;
+    }
+
+    #queueList {
+      list-style-type: none;
+      padding: 0;
+      margin-top: 10px;
+      color: beige;
+      background-color: rgb(80, 118, 74);
+      width: 300px;
+      margin-left: auto;
+      margin-right: auto;
+      border-radius: 10px;
+    }
+
+    #queueList li {
+      padding: 5px;
+      border-bottom: 1px solid beige;
+    }
+
+    img {
+      margin-top: 20px;
+    }
+   .chatot{
+     margin: 0; 
+     position: absolute; 
+     left: 80%; 
+     top: 5%; 
+    }
+
+    .rowlet {    
+    margin: 0; 
+    position: absolute; 
+    left: 5%; 
+    top: 50%; 
+  }
+
+  </style>
+</head>
+<body>
+
+  <h1>The Bug Bar</h1>
+  <br>
+  <p> If you are a bug you may be eaten.<u> Enter at your own risk!</u> </p>
+  <p>Enter your name to get in line:</p>
+  
+
+  <input type="text" id="nameInput" placeholder="Your name">
+  <br>
+  <button onclick="addName()">Add to Waitlist</button>
+  <button onclick="serveNext()">Serve Bugs</button>
+
+  <h3 id="nowServing">No one is eating</h3>
+
+  <ul id="queueList"></ul>
+
+<!----These are my favorite little pokemon :D ---->
+  <img src="Rowlet.webp" height="150" class="rowlet">
+  <img src="chatot.png" height="150" class="chatot">
+
+  <script>
+    const queue = [];
+
+    function updateList() {
+      const list = document.getElementById("queueList");
+      list.innerHTML = "";
+      if (queue.length === 0) {
+        list.innerHTML = "<li>The Bug Bar is Empty.</li>";
+      } else {
+        for (let i = 0; i < queue.length; i++) {
+          const li = document.createElement("li");
+          li.textContent = queue[i];
+          list.appendChild(li);
+        }
+      }
+    }
+
+    function addName() {
+      const name = document.getElementById("nameInput").value.trim();
+      if (name === "") {
+        alert("Please enter your name!");
+        return;
+      }
+      queue.push(name);
+      document.getElementById("nameInput").value = "";
+      updateList();
+    }
+
+    function serveNext() {
+      const nowServing = document.getElementById("nowServing");
+      if (queue.length === 0) {
+        nowServing.textContent = "No one is eating";
+      } else {
+        const person = queue.shift();
+        nowServing.textContent = person +" is now eating!" ;
+      }
+      updateList();
+    }
+
+    updateList();
+  </script>
+
+</body>
+</html>

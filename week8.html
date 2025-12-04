@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="description" content="Week 8 stuff">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Mattie M. Bellet">
+    <link rel="stylesheet" href="mystyle.css">
+    <title>Week 8</title>
+    <link rel="shortcut icon" href="Screenshot 2025-10-16 121022.png">
+
+<style>
+    body {
+            background-color: rgb(141, 167, 138);
+        }
+    .Text {
+            margin-left: auto; 
+            margin-right: auto;
+            color: beige;
+            background-color: rgb(80, 118, 74); ;
+            width: 250px;
+            height: auto;
+            margin: 20px;
+            text-align: center;
+            margin-left: auto;
+            margin-right: auto;
+            border-radius: 10px; 
+        }
+        
+    button {
+         margin-left: auto; 
+        margin-right: auto;
+        color: beige;
+        background-color: rgb(80, 118, 74); ;
+        width: 250px;
+        height: auto;
+        margin: 20px;
+        text-align: center;
+        margin-left: auto;
+        margin-right: auto;
+        border-radius: 10px;      
+    } 
+    
+    
+
+</style>     
+</head>
+
+<body>
+     <!-- Text stuff -->
+    <h1 class="Text" id="mainHeader">Week 8 stuff</h1>
+
+    <!-- Buttons stuff -->
+    <button onclick="func1()">Replace Everything</button>
+    <button onclick="func2()">Log to Console</button>
+    <button onclick="func3()">Alert</button>
+    <button onclick="func4()">Update Header</button>
+    <button onclick="mysteryFunction()">Mystery Greeting</button>
+    <br> 
+    <img src="Meforreal.gif">
+
+    <!-- Javashit -->
+    <script>
+        function func1() {
+            document.write("I've replaced everything yippie");
+        }
+
+        function func2() {
+            console.log("Stealthy");
+        }
+
+        function func3() {
+            alert("Alerted");
+        }
+
+        function func4() {
+            document.getElementById("mainHeader").innerText = "Aloha";
+        }
+
+        function mysteryFunction() {
+            let res = prompt("Mattie");
+            if (res !== null && res.trim() !== "") {
+                document.getElementById("mainHeader").innerText = "Hello, " + res;
+            }
+            alert("Name was Mattie" + res);
+        }
+    </script>
+</body>
+
+</html>

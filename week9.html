@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="Mattie" content="Week 9 stuff">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter and Square Function</title>
+    <link rel="shortcut icon" href="og me.webp">
+
+<style>
+    body {
+        background-color: rgb(141, 167, 138);
+        text-align: center;
+    }
+
+    .Text {
+        color: beige;
+        background-color: rgb(80, 118, 74);
+        width: 250px;
+        margin: 20px auto;
+        text-align: center;
+        border-radius: 10px;
+        padding: 10px;
+    }
+
+    button {
+        display: block;               
+        color: beige;
+        background-color: rgb(80, 118, 74);
+        width: 250px;
+        margin: 20px auto;
+        border-radius: 10px;
+        padding: 10px;
+        font-size: 1em;
+    }
+
+    img {
+        display: block;            
+        margin: 20px auto;        
+        width: 200px;               
+        border-radius: 10px;         
+    }
+
+</style>
+</head>
+
+<body>
+    <h1 class="Text" id="display">10</h1>
+    <br>
+
+    <button onclick="increment()">Increase by 1</button>
+    <button onclick="square()">Square the Number</button>
+
+    <script>
+        let counter = 10;
+
+        function updateDisplay(value) {
+            document.getElementById("display").textContent = value;
+        }
+
+        function increment() {
+            counter += 1;
+            updateDisplay(counter);
+        }
+
+        function square() {
+            counter *= counter;
+            updateDisplay(counter);
+        }
+
+        updateDisplay(counter);
+    </script>
+    <img src="og me.webp">
+    <h3 class="Text"> Me on plane ^ </h3>
+</body>
+</html>

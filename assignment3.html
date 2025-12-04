@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Mattie Bellet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shiny Calculator</title>
+    <link rel="shortcut icon" href="1011863.png">
+    
+
+    <style>
+
+    body {
+        background-color: rgb(141, 167, 138);
+        text-align: center;
+    }
+
+    .Text {
+        color: beige;
+        background-color: rgb(80, 118, 74);
+        width: 250px;
+        margin: 20px auto;
+        text-align: center;
+        border-radius: 10px;
+        padding: 10px;
+    }
+
+    button {
+        display: block;               
+        color: beige;
+        background-color: rgb(80, 118, 74);
+        width: 250px;
+        margin: 20px auto;
+        border-radius: 10px;
+        padding: 10px;
+        font-size: 1em;
+    }
+    .grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: repeat(5, auto);
+        gap: 10px;
+        justify-items: center;
+        align-items: center;
+    }
+    
+    button:hover {
+      background-color: #2a4d2a;
+    }
+
+    img {
+        display: block;            
+        margin: 20px auto;        
+        width: 200px;               
+        border-radius: 10px;         
+    }
+
+    .display {
+      list-style-type: none;
+      padding: 0;
+      margin-top: 10px;
+      color: beige;
+      background-color: rgb(80, 118, 74);
+      width: 300px;
+      margin-left: auto;
+      margin-right: auto;
+      border-radius: 10px;
+    }
+    
+</style>
+    </style>
+</head>
+<body>
+
+<div class="display">
+    <div  id="totalDisplay">Total: 0</div>
+</div>
+
+<div class="display">
+<div  id="inputDisplay">Input: 0</div>
+</div>
+
+<br>
+<br>
+
+<div class="grid">
+    <button onclick="setInput(1)">1</button>
+    <button onclick="setInput(2)">2</button>
+    <button onclick="setInput(3)">3</button>
+
+    <button onclick="setInput(4)">4</button>
+    <button onclick="setInput(5)">5</button>
+    <button onclick="setInput(6)">6</button>
+
+    <button onclick="setInput(7)">7</button>
+    <button onclick="setInput(8)">8</button>
+    <button onclick="setInput(9)">9</button>
+
+    <button onclick="setInput(0)">0</button>
+    <button onclick="operate('+')">+</button>
+    <button onclick="operate('-')">-</button>
+
+    <button onclick="operate('*')">*</button>
+    <button onclick="operate('/')">/</button>
+    <button onclick="resetCalc()" style"/* . */">Reset</button>
+</div>
+
+<script>
+    let total = 0;
+    let input = 0;
+
+    function updateDisplays() {
+        document.getElementById("totalDisplay").textContent = `Total: ${total}`;
+        document.getElementById("inputDisplay").textContent = `Input: ${input}`;
+    }
+
+    function setInput(num) {
+        input = num;
+        updateDisplays();
+    }
+
+    function operate(op) {
+        if (op === '+') total += input;
+        if (op === '-') total -= input;
+        if (op === '*') total *= input;
+        if (op === '/') total = input === 0 ? total : total / input;
+        updateDisplays();
+    }
+
+    function resetCalc() {
+        total = 0;
+        input = 0;
+        updateDisplays();
+    }
+</script>
+
+</body>
+</html>

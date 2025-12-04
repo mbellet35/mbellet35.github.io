@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="description" content="Bird and Bat Basics in Rehabilitation">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Mattie M. Bellet">
+  <link rel="shortcut icon" href="Screenshot 2025-11-30 144410.png">
+  <title>B&B Basics</title>
+
+  
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Caveat:wght@500&display=swap" rel="stylesheet">
+
+  <style>
+    
+    body {
+      margin: 0;
+      font-family: "Open Sans", sans-serif;
+      color: #333;
+      background-color: #f7f7f2;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    
+    header {
+      background:url(birdbat2.jpg) center/cover no-repeat;
+      text-align: center;
+      color: white;
+      padding: 100px 20px;
+      position: relative;
+    }
+
+    header::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.4);
+    }
+
+    header h1 {
+      position: relative;
+      font-size: 3rem;
+      font-family: "Caveat", cursive;
+      margin: 0;
+      z-index: 1;
+    }
+
+    
+    nav {
+      background-color: #334d2e;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      padding: 10px 0;
+    }
+
+    nav a {
+      color: #f7f7f2;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+      margin: 8px 15px;
+      padding: 8px 15px;
+      border-radius: 25px;
+      transition: all 0.3s ease;
+    }
+
+    nav a:hover {
+      background-color: #a6c48a;
+      color: #1d2819;
+    }
+
+    
+    main {
+      flex: 1;
+      max-width: 900px;
+      margin: 40px auto;
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      padding: 40px 30px;
+    }
+
+    main h2 {
+      font-family: "Caveat", cursive;
+      font-size: 2rem;
+      color: #334d2e;
+      text-align: center;
+      margin-top: 0;
+    }
+
+    main p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      text-align: center;
+      color: #444;
+    }
+
+    
+    footer {
+      background-color: #334d2e;
+      color: white;
+      text-align: center;
+      padding: 30px 10px;
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: #a6c48a;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        padding: 70px 10px;
+      }
+      main {
+        margin: 20px;
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Bird and Bat Basics in Rehabilitation</h1>
+  </header>
+
+  <nav>
+    <a href="https://euclid.nmu.edu/~mbellet/final/finalproject">About</a>
+    <a href="https://euclid.nmu.edu/~mbellet/final/bird%20part">Birds</a>
+    <a href="https://euclid.nmu.edu/~mbellet/final/bat%20part">Bats</a>
+    <a href="https://euclid.nmu.edu/~mbellet/final/contact%20part">Contact</a>
+  </nav>
+
+  <main>
+    <h2>Understanding Rehabilitation</h2>
+    <p>Rehabilitation helps injured, orphaned, or sick birds and bats recover and return to their natural habitats. It combines veterinary care, specialized nutrition, and safe housing designed to minimize stress and maximize recovery.</p>
+
+    <h2>Importance of Birds in Our Ecosystem</h2>
+    <p>Birds play crucial roles in pollination, seed dispersal, and pest control. Their presence helps maintain ecological balance and supports biodiversity across various environments.</p>
+
+    <h2>Importance of Bats in Our Ecosystem</h2>
+    <p>Bats contribute significantly to insect control and pollination. They help farmers by naturally reducing pests, saving billions of dollars annually in pesticide use.</p>
+  </main>
+
+  <footer>
+    B&B Basics | Designed by Mattie M. Bellet |
+    
+  </footer>
+</body>
+</html>
+
